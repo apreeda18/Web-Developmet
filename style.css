@@ -1,34 +1,26 @@
-*{
-    margin: 0px;
-    padding: 0px;
+ody {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
 }
 
-body {
-    font-family: sans-serif;
-    background-color: #82b1e1; /* Light blue-grey background */
-    color: #e4c4c4;
-    line-height: 1.6;
+form {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
 }
-main{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.container {
-    /* display: flex; */
-    border: solid;
-    /* justify-content: center; */
-    border-radius: 0px;
-}
-.username{
-display: flex;
-flex-direction: column;
-padding: 10px;
-margin: 10px;
-font-size: 20px;
-}
-.password{
-display: flex;
-flex-direction: row-reverse; 
 
-}]
+input {
+    padding: 8px;
+    margin: 8px;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+}
